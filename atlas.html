@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="site-wrap">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <span>Kosmas</span>
+      </a>
+      <nav class="nav">
+        <a class='' href='index.html'>Start</a>
+        <a class='' href='odkrycia.html'>Odkrycia</a>
+        <a class='' href='galeria.html'>Galeria</a>
+        <a class='' href='obserwacja.html'>Obserwacja</a>
+        <a class='active' href='atlas.html'>Atlas</a>
+      </nav>
+      <div class="controls">
+        <button class="icon-btn" id="themeBtn" type="button">🌙</button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<main class="site-wrap">
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Atlas galaktyk</h2>
+        <p>Mała dodatkowa podstrona, która porządkuje najważniejsze typy galaktyk i daje bardziej rozbudowany efekt całej strony.</p>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="spiralne" type="button">Spiralne</button>
+      <button class="tab" data-tab="eliptyczne" type="button">Eliptyczne</button>
+      <button class="tab" data-tab="nieregularne" type="button">Nieregularne</button>
+      <button class="tab" data-tab="soczewkowate" type="button">Soczewkowate</button>
+    </div>
+
+    <div class="tab-panels">
+      <div class="panel active" data-panel="spiralne">
+        <div class="panel-grid">
+          <div class="card pad">
+            <h3>Galaktyki spiralne</h3>
+            <p>Najbardziej rozpoznawalne dzięki ramionom, które wiją się wokół jasnego centrum. To właśnie taki układ najczęściej kojarzy się z kosmosem w filmach i grafikach.</p>
+          </div>
+          <div class="card pad panel-list">
+            <div class="line"><span>Wygląd</span><strong>ramiona i jądro</strong></div>
+            <div class="line"><span>Kolory</span><strong>mocny kontrast</strong></div>
+            <div class="line"><span>Klimat</span><strong>dynamiczny</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="eliptyczne">
+        <div class="panel-grid">
+          <div class="card pad">
+            <h3>Galaktyki eliptyczne</h3>
+            <p>Maję prostszy kształt i często wyglądają jak duża, rozmyta kula światła. Dobrze pokazują, że kosmos nie musi być tylko efektowny, ale też spokojny i symetryczny.</p>
+          </div>
+          <div class="card pad panel-list">
+            <div class="line"><span>Wygląd</span><strong>gładki kształt</strong></div>
+            <div class="line"><span>Ruch</span><strong>mniej wyraźny</strong></div>
+            <div class="line"><span>Klimat</span><strong>stabilny</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="nieregularne">
+        <div class="panel-grid">
+          <div class="card pad">
+            <h3>Galaktyki nieregularne</h3>
+            <p>Nie mają jednego konkretnego układu, dlatego wyglądają bardziej chaotycznie. Przez to świetnie pasują do stron z kosmicznym, nowoczesnym stylem.</p>
+          </div>
+          <div class="card pad panel-list">
+            <div class="line"><span>Wygląd</span><strong>chaotyczny</strong></div>
+            <div class="line"><span>Detale</span><strong>różnorodne</strong></div>
+            <div class="line"><span>Klimat</span><strong>surowy</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="soczewkowate">
+        <div class="panel-grid">
+          <div class="card pad">
+            <h3>Galaktyki soczewkowate</h3>
+            <p>To coś pomiędzy spiralnymi i eliptycznymi. Mają płaski dysk, ale bez mocno zarysowanych ramion, więc wyglądają ciekawie i trochę tajemniczo.</p>
+          </div>
+          <div class="card pad panel-list">
+            <div class="line"><span>Wygląd</span><strong>płaski dysk</strong></div>
+            <div class="line"><span>Ruch</span><strong>zbalansowany</strong></div>
+            <div class="line"><span>Klimat</span><strong>tajemniczy</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Autor strony : Filip Chodera 3 GPM</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

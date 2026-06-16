@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria </title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="site-wrap">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <span>Kosmas i Wszechświat</span>
+      </a>
+      <nav class="nav">
+        <a class='' href='index.html'>Start</a>
+        <a class='' href='odkrycia.html'>Odkrycia</a>
+        <a class='active' href='galeria.html'>Galeria</a>
+        <a class='' href='obserwacja.html'>Obserwacja</a>
+        <a class='' href='atlas.html'>Atlas</a>
+      </nav>
+      <div class="controls">
+        <button class="icon-btn" id="themeBtn" type="button">🌙</button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<main class="site-wrap">
+  <section class="hero gallery-hero">
+    <div class="hero-inner">
+      <div>
+        <div class="kicker"><span class="kicker-dot"></span> </div>
+        <h1>Galeria</h1>
+       
+        <div class="hero-actions">
+          <a class="btn primary" href="obserwacja.html">Dodaj obserwację</a>
+          <a class="btn secondary" href="odkrycia.html">Przejdź do odkryć</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="gallery-grid">
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy1.jpg"><img src="img/galaxy1.jpg" alt=""><div class="label">Galaktyka 1</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy2.jpg"><img src="img/galaxy2.jpg" alt=""><div class="label">Galaktyka 2</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy3.jpg"><img src="img/galaxy3.jpg" alt=""><div class="label">Galaktyka 3</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy4.jpg"><img src="img/galaxy4.jpg" alt=""><div class="label">Galaktyka 4</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy5.jpg"><img src="img/galaxy5.jpg" alt=""><div class="label">Galaktyka 5</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy6.jpg"><img src="img/galaxy6.jpg" alt=""><div class="label">Galaktyka 6</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy7.jpg"><img src="img/galaxy7.jpg" alt=""><div class="label">Galaktyka 7</div></div>
+      <div class="gallery-item" data-modal="open" data-src="img/galaxy8.jpg"><img src="img/galaxy8.jpg" alt=""><div class="label">Galaktyka 8</div></div>
+    </div>
+  </section>
+</main>
+<div class="modal" id="modal"><img id="modalImg" alt="Podgląd grafiki"></div>
+<footer>Autor strony : Filip Chodera 3 GPM</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

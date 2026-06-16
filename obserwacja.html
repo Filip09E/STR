@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obserwacja </title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="site-wrap">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <span>Kosmas</span>
+      </a>
+      <nav class="nav">
+        <a class='' href='index.html'>Start</a>
+        <a class='' href='odkrycia.html'>Odkrycia</a>
+        <a class='' href='galeria.html'>Galeria</a>
+        <a class='active' href='obserwacja.html'>Obserwacja</a>
+        <a class='' href='atlas.html'>Atlas</a>
+      </nav>
+      <div class="controls">
+        <button class="icon-btn" id="themeBtn" type="button">🌙</button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<main class="site-wrap">
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Dodaj własną obserwację</h2>
+        <p>Ten formularz zapisuje dane lokalnie. Po odświeżeniu strony notatki nadal są widoczne, więc wygląda to bardziej jak mały dziennik obserwacji.</p>
+      </div>
+      <div class="card pad"><h3>Wpisy</h3><p><strong id="obsCount">0</strong> zapisanych obserwacji</p></div>
+    </div>
+
+    <div class="observation">
+      <div class="card pad">
+        <form id="obsForm" class="form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Imię" required>
+            <input type="text" name="object" placeholder="Nazwa obiektu" required>
+          </div>
+          <div class="form-row">
+            <select name="category" required>
+              <option value="Galaktyka">Galaktyka</option>
+              <option value="Mgławica">Mgławica</option>
+              <option value="Gwiazda">Gwiazda</option>
+              <option value="Planeta">Planeta</option>
+            </select>
+            <input type="text" placeholder="Miejsce obserwacji" value="Nocne niebo">
+          </div>
+          <textarea name="note" placeholder="Krótki opis obserwacji" required></textarea>
+          <button class="btn primary" type="submit">Zapisz notatkę</button>
+        </form>
+      </div>
+
+      <div class="card pad">
+        <h3>Lista zapisanych wpisów</h3>
+        <div id="savedList" class="saved-list"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Autor strony : Filip Chodera 3 GPM</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
